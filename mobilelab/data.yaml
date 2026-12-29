@@ -1,0 +1,6 @@
+schema_version: 1
+resources:
+  brews:
+    path: /api/brews
+    id: id
+    seed: seeds/brews.json
