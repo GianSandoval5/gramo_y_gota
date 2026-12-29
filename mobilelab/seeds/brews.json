@@ -1,0 +1,35 @@
+[
+  {
+    "id": "demo-1",
+    "bean": "Nube de Piura",
+    "grams": 15,
+    "ratio": 16,
+    "durationSec": 180,
+    "grind": "Media",
+    "brewedAt": "2026-12-17T14:00:00.000Z",
+    "rating": 5,
+    "notes": "Final dulce y notas de cacao."
+  },
+  {
+    "id": "demo-2",
+    "bean": "Nube de Piura",
+    "grams": 15,
+    "ratio": 16,
+    "durationSec": 180,
+    "grind": "Media fina",
+    "brewedAt": "2026-12-16T15:30:00.000Z",
+    "rating": 3,
+    "notes": "Cuerpo intenso, final un poco seco."
+  },
+  {
+    "id": "demo-3",
+    "bean": "Valle de ámbar",
+    "grams": 18,
+    "ratio": 15,
+    "durationSec": 150,
+    "grind": "Media gruesa",
+    "brewedAt": "2026-12-14T13:00:00.000Z",
+    "rating": 4,
+    "notes": "Recuerda a cáscara de mandarina."
+  }
+]

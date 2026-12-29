@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Gramo y Gota",
+    "slug": "gramo-y-gota",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "android": { "package": "dev.giansandoval.gramoygota" },
+    "ios": {
+      "bundleIdentifier": "dev.giansandoval.gramoygota",
+      "supportsTablet": true
+    },
+    "web": { "bundler": "metro" }
+  }
+}
